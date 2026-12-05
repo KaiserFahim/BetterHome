@@ -1,0 +1,191 @@
+{
+  "name": "BetterHome",
+  "repo": "BetterHome",
+  "version": "1.0.0-bms",
+  "live": true,
+  "artifact": "artifacts/BetterHome-1.0.0-bms.jar",
+  "sha256": "23151d4a95822ab959961ff74487cafd59a3fc9939c063cd03a7ac28f9cff22a",
+  "source_root": "G:/Github Repos/BetterHome",
+  "source_files": [
+    {
+      "class": "com/bms/betterhome/BetterHomePlugin",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\BetterHomePlugin.java",
+      "sha256": "ee17f5be9def4419e3b0b88df918b52160171d5bacdd679f0a46f771699cd4e4",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/chat/ChatSessionManager",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\chat\\ChatSessionManager.java",
+      "sha256": "be66812ec39bb87ab5d21e849dea55f3851b4585e8191e68e33a74897c65f59c",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/command/BetterHomeCommands",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\command\\BetterHomeCommands.java",
+      "sha256": "79459eeac51b8836383ac3f698f3a675300263fc04b40b318fe562e75ef90595",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/config/ConfigMigrator",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\config\\ConfigMigrator.java",
+      "sha256": "df876d8479040ee752c7ab121455b1a9cd9ada658acd8bc05f5aefc69c6aa057",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/economy/PurchaseJournal",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\economy\\PurchaseJournal.java",
+      "sha256": "f1ab8856233202e979da56863f66caecb2dc38c7962e7d92601dc5ada4b3bb81",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/economy/PurchaseService",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\economy\\PurchaseService.java",
+      "sha256": "ed0816099c825da13e7a88844c7f61f9dd61a6872c02d23bf0932f67f6aab86f",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/economy/VaultEconomyHook",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\economy\\VaultEconomyHook.java",
+      "sha256": "f5f1df35b954f9520cf31d2683487b60c22135d6d064321cf923abd2c6d03b2b",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/ConfirmDeleteMenu",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\ConfirmDeleteMenu.java",
+      "sha256": "4317e99711237e37df22433bf649da52e296f50f272df88f6ca930753f366419",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/EditDraft",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\EditDraft.java",
+      "sha256": "d6bfc58c1313ade4dfefb4f592c3be9cb6e4516e1f11726d01a77f6e4112b33c",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/EditMenu",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\EditMenu.java",
+      "sha256": "6c6b7bbf3183464902ed0259fa67e99a443957cdcbd9b03d7ec035507ed89aa1",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/HomeMenu",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\HomeMenu.java",
+      "sha256": "d61194fe76eb805f837a129791cc0a496da371fac17856d7a8fc431f6f8e7b71",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/MenuAction",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\MenuAction.java",
+      "sha256": "f6da603f88c6e4819b46f30f18b64dc322a1bbd587fddf44c0349b833eae69d1",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/MenuController",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\MenuController.java",
+      "sha256": "bfdb06a395ff2437a44a8290114348aa3defee7abe13c6390821525c22730ae8",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/MenuItems",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\MenuItems.java",
+      "sha256": "c30c0d829cf4b33e37b65fb7363f074111c488650d0872dd8eb9f26ceb44ca92",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/gui/MenuListener",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\gui\\MenuListener.java",
+      "sha256": "cb018d73d82216dee8bd9817c52b331b30c692eb41e404c2f16fec565be35f7b",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/integration/BetterHomeExpansion",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\integration\\BetterHomeExpansion.java",
+      "sha256": "c7ab12346dc61e4fa604e0c391882f1aa0e2628b904841acadc663e19d17ec41",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/integration/StatisticsListener",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\integration\\StatisticsListener.java",
+      "sha256": "01dcb652b86741eb2a80388980f744b821a4b70ed7ceade9a27915230ff4a4b0",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/model/Home",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\model\\Home.java",
+      "sha256": "4d722ce0c2e8dcb6ab9bca47e0f2189392c1317b3a969d37936c424340d626a0",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/model/PlayerData",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\model\\PlayerData.java",
+      "sha256": "6a679da33f559d8f8b8767a436d99d8c261c9067047f2ee5a18796a1c772219c",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/service/HomeService",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\service\\HomeService.java",
+      "sha256": "9e5bc079f84d9a0b029997544800a17e1e189e770603954fc5ba470d95e346f6",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/storage/YamlHomeRepository",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\storage\\YamlHomeRepository.java",
+      "sha256": "955bb19c552e30d183b70e9ccb463e93beabcb4a64a11807a5bf1730108a0d41",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/teleport/TeleportListener",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\teleport\\TeleportListener.java",
+      "sha256": "00902efd2d24633bb7e8b9901ae892065b12c34a65f7286fb2f2917fdfa33494",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/teleport/TeleportManager",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\teleport\\TeleportManager.java",
+      "sha256": "e701975255fd867382edaed30022a65f0b5967d13c5a25e121ea7968ea3b0bf9",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/tier/EntitlementSnapshot",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\tier\\EntitlementSnapshot.java",
+      "sha256": "6ee5023a0d6874c5432afaa45a01a57981eaf387eacc80b31b690f80a6e8c419",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/tier/TierDefinition",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\tier\\TierDefinition.java",
+      "sha256": "bef1b09ff78f5c3eb419d769d875c5d2a43d1879e23dbdbd6309445d2ca89e0f",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/tier/TierService",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\tier\\TierService.java",
+      "sha256": "727d862aa4219d7a1798db07f268aded2eb327f554c46c7d3c5f9e4116163d42",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/util/NamePolicy",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\util\\NamePolicy.java",
+      "sha256": "2e62171a1a3bc83bdd4a3a2f4f7cd208bf9bd351392d04a7e7c39b432e8a3786",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/util/Text",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\util\\Text.java",
+      "sha256": "30f2afbeebb34ef6ca4970a4f58d07f3adf1955ae2cca4f0431177b196821cc4",
+      "alternatives": []
+    },
+    {
+      "class": "com/bms/betterhome/util/WorldRules",
+      "source": "G:\\Github Repos\\BetterHome\\src\\main\\java\\com\\bms\\betterhome\\util\\WorldRules.java",
+      "sha256": "d7f13241beeb15d5b83a19b3f35766cad42bf31362796c3ac61ad1e4d69beb84",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\rank-changes-20261202\\staging\\plugins\\BetterHome-1.0.0-bms.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

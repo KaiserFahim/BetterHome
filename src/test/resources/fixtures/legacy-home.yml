@@ -1,0 +1,15 @@
+homes:
+  Home:
+    world: world
+    x: 12.25
+    y: 64.0
+    z: -8.75
+    yaw: 90.5
+    pitch: -12.25
+  Mine:
+    world: world
+    x: 120.125
+    y: -20.0
+    z: 33.875
+    yaw: 180.0
+    pitch: 0.0

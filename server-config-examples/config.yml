@@ -1,0 +1,207 @@
+config-version: 2
+settings:
+  default-home-name: home
+  max-homes-default: 1
+  teleport-warmup: 5
+  teleport-cooldown: 60
+  cancel-on-move: true
+  naming-timeout-seconds: 60
+  world-blacklist: []
+  placeholder-enabled: true
+  unlimited-display: ∞
+permission-tiers:
+  default:
+    display-name: Default
+    permission: betterhome.tier.default
+    priority: 0
+    free-slots: 1
+    buyable-slots: 0
+    price: 10000.0
+  drifter:
+    display-name: Drifter
+    permission: betterhome.tier.drifter
+    priority: 100
+    free-slots: 1
+    buyable-slots: 3
+    price: 10000.0
+  trench:
+    display-name: Trench
+    permission: betterhome.tier.trench
+    priority: 200
+    free-slots: 1
+    buyable-slots: 5
+    price: 10000.0
+  kraken:
+    display-name: Kraken
+    permission: betterhome.tier.kraken
+    priority: 300
+    free-slots: 1
+    buyable-slots: 9
+    price: 10000.0
+  abyssal:
+    display-name: Abyssal
+    permission: betterhome.tier.abyssal
+    priority: 400
+    free-slots: 1
+    buyable-slots: 14
+    price: 10000.0
+  unlimited:
+    display-name: Unlimited
+    permission: betterhome.tier.unlimited
+    priority: 1000
+    unlimited: true
+    free-slots: 0
+    buyable-slots: 0
+    price: 0.0
+  abyss:
+    display-name: Abyss
+    permission: betterhome.tier.abyss
+    priority: 500
+    free-slots: 1
+    buyable-slots: 2
+    price: 10000
+  celestial:
+    display-name: Celestial
+    permission: betterhome.tier.celestial
+    priority: 600
+    free-slots: 1
+    buyable-slots: 4
+    price: 10000
+  eternal:
+    display-name: Eternal
+    permission: betterhome.tier.eternal
+    priority: 700
+    free-slots: 1
+    buyable-slots: 6
+    price: 10000
+  booster:
+    display-name: Booster
+    permission: betterhome.tier.booster
+    priority: 450
+    free-slots: 1
+    buyable-slots: 1
+    price: 10000
+  youtuber:
+    display-name: MEDIA
+    permission: betterhome.tier.youtuber
+    priority: 600
+    free-slots: 1
+    buyable-slots: 4
+    price: 10000
+gui:
+  border-glass: PURPLE_STAINED_GLASS_PANE
+  fill-glass: GRAY_STAINED_GLASS_PANE
+  separator-glass: PURPLE_STAINED_GLASS_PANE
+  dye-occupied: RED_DYE
+  dye-empty: WHITE_DYE
+  confirm-glass-yes: LIME_STAINED_GLASS_PANE
+  confirm-glass-no: RED_STAINED_GLASS_PANE
+  buy-info-material: DIAMOND_BLOCK
+  buy-button-material: CYAN_DYE
+  bed-colors:
+  - CYAN_BED
+  - PURPLE_BED
+  - BLUE_BED
+  - LIGHT_BLUE_BED
+  - LIME_BED
+  - YELLOW_BED
+  - ORANGE_BED
+  - PINK_BED
+  - WHITE_BED
+  - MAGENTA_BED
+  - GREEN_BED
+  - RED_BED
+  - BROWN_BED
+  - GRAY_BED
+  - LIGHT_GRAY_BED
+  - BLACK_BED
+gui-text:
+  title: <dark_gray>[<gradient:#a855f7:#60efff>BetterHome</gradient><dark_gray>] <white>My
+    Homes
+  header-name: <gradient:#a855f7:#60efff><bold>My Homes</bold></gradient>
+  header-lore: '<gray>Homes: <white><count> <dark_gray>/ <white><max>'
+  header-tier: '<gray>Tier: <white><tier> <dark_gray>• <gray>Free: <white><free> <dark_gray>•
+    <gray>Purchased: <white><purchased>'
+  home-name: <gradient:#a855f7:#60efff><bold><name></bold></gradient>
+  home-lore-world: <dark_gray>World  <gray><world>
+  home-lore-coords: <dark_gray>X <gray><x>  <dark_gray>Y <gray><y>  <dark_gray>Z <gray><z>
+  home-lore-action: <yellow>▶ Click to teleport
+  home-lore-edit: <aqua>⇧ Shift-click to edit
+  dye-occupied-name: <red>⌫ Delete Home
+  dye-occupied-lore: <dark_gray>Click to delete <white><name>
+  empty-bed-name: <gray>Empty Slot
+  empty-bed-lore: <dark_gray>Click to set a home here
+  empty-dye-name: <green>✚ Set Home Here
+  empty-dye-lore: <gray>Click to set a home at your location
+  nav-prev: <gray>« Previous
+  nav-next: <gray>Next »
+  info-name: <white><bold>My Homes</bold>
+  info-lore-count: '<gray>Homes: <white><count> <dark_gray>/ <white><max>'
+  info-lore-page: <dark_gray>Page <white><page> <dark_gray>/ <white><total>
+  info-lore-hint1: <dark_gray>Click bed to teleport
+  info-lore-hint2: <dark_gray>Click red dye to delete
+  buy-info-name: <aqua><bold>Home Slot Entitlement</bold>
+  buy-info-lore: '<gray>Tier <white><tier><gray>: <white><free> free <dark_gray>+
+    <white><purchased> purchased'
+  buy-name: <aqua><bold>Buy Home Slot</bold>
+  buy-lore-price: '<gray>Price: <white><price>'
+  buy-lore-remaining: '<gray>Purchases remaining: <white><remaining>'
+  buy-unavailable: <red>No more slots can be purchased
+  confirm-title: <dark_gray>Delete <red><name><dark_gray>?
+  confirm-info-lore: <red>This home will be permanently deleted!
+  confirm-yes-name: <green><bold>✔ Confirm Delete</bold>
+  confirm-yes-lore1: <gray>Delete home '<white><name><gray>'
+  confirm-yes-lore2: <dark_gray>This cannot be undone.
+  confirm-no-name: <red><bold>✘ Cancel</bold>
+  confirm-no-lore: <gray>Go back to your homes.
+  edit-title: <dark_gray>Edit <aqua><name>
+  edit-current-name: <green><bold>Use Current Location</bold>
+  edit-current-lore: <gray>Stage your current position and rotation
+  edit-coordinates-name: <aqua><bold>Enter Coordinates</bold>
+  edit-coordinates-lore: <gray>Enter world x y z yaw pitch in chat
+  edit-summary-name: <white><bold>Staged Location</bold>
+  edit-save-name: <green><bold>✔ Save</bold>
+  edit-cancel-name: <red><bold>✘ Cancel</bold>
+messages:
+  prefix: <dark_gray>[<gradient:#a855f7:#60efff>BetterHome</gradient><dark_gray>]
+    <reset>
+  home-set: <green>✔ Home '<white><name><green>' has been set!
+  home-updated: <green>✔ Home '<white><name><green>' has been updated!
+  home-deleted: <red>✖ Home '<white><name><red>' deleted.
+  home-not-found: <red>✘ Home '<white><name><red>' not found.
+  home-limit: <red>✘ Home limit reached! You can have at most <white><limit><red>
+    home(s).
+  blocked-world: <red>✘ Homes cannot be created or edited in <white><world><red>.
+  teleport-success: <green>✔ Teleported to <white><name><green>!
+  teleport-cancelled: <red>✘ Teleport cancelled.
+  teleport-cooldown: <red>✘ Please wait <white><seconds>s<red> before teleporting
+    again.
+  teleport-missing-world: <red>✘ The world for home '<white><name><red>' is unavailable.
+  home-set-prompt: <gray>Type a name for your new home in chat. <dark_gray>('cancel'
+    to abort)
+  home-set-cancelled: <gray>✖ Cancelled.
+  edit-coordinate-prompt: <gray>Type <white>world x y z yaw pitch<gray>, or <white>cancel<gray>.
+  edit-invalid-coordinates: '<red>✘ Invalid location. Use: world x y z yaw pitch'
+  edit-staged: <green>✔ Location staged. Click Save to apply it.
+  edit-saved: <green>✔ Home '<white><name><green>' was updated.
+  edit-stale: <red>✘ That home changed or disappeared; the edit was not saved.
+  no-homes: <gray>You have no homes set. Use <white>/sethome [name]<gray> to create
+    one.
+  no-permission: <red>✘ You don't have permission for this.
+  player-only: <red>✘ This command can only be used by players.
+  invalid-name: <red>✘ Invalid name — use 1–24 letters, numbers, - or _ only.
+  purchase-success: <green>✔ Purchased one home slot for <white><price><green>.
+  purchase-no-provider: <red>✘ Home-slot purchases are unavailable because no economy
+    provider is active.
+  purchase-unavailable: <red>✘ Your tier cannot purchase another home slot.
+  purchase-insufficient: <red>✘ You need <white><price><red> to purchase a home slot.
+  purchase-failed: <red>✘ The purchase failed; no slot was granted.
+  purchase-busy: <red>✘ A home-slot purchase is already being processed.
+  purchase-stale: <red>✘ That menu action expired; reopen the homes menu.
+  naming-timeout: <gray>✖ Home naming timed out.
+teleport-title:
+  title: <gradient:#a855f7:#60efff><bold><seconds></bold></gradient>
+  subtitle: <gray>Teleporting to <white><name>
+  fade-in-ms: 0
+  stay-ms: 1100
+  fade-out-ms: 0

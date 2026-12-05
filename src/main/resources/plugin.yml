@@ -1,0 +1,89 @@
+name: BetterHome
+version: '1.0.0-bms'
+main: com.bms.betterhome.BetterHomePlugin
+api-version: '26.2'
+authors: [BMS]
+description: BMS maintained recreation of the BetterHome GUI home system.
+softdepend: [Vault, PlaceholderAPI]
+
+commands:
+  home:
+    description: Open the home GUI or teleport to a named home
+    usage: /<command> [name]
+    aliases: [homes]
+  sethome:
+    description: Set or update a home at your current position
+    usage: /<command> [name]
+  delhome:
+    description: Delete a named home
+    usage: /<command> <name>
+  buyhomeslot:
+    description: Purchase one additional home slot
+    usage: /<command>
+    aliases: [buyslot]
+
+permissions:
+  betterhome.command.home:
+    default: true
+  betterhome.command.sethome:
+    default: true
+  betterhome.command.delhome:
+    default: true
+  betterhome.command.buyhomeslot:
+    default: true
+  betterhome.buyhome:
+    default: true
+  betterhome.tier.default:
+    default: true
+  betterhome.tier.vip:
+    default: false
+  betterhome.tier.premium:
+    default: false
+  betterhome.tier.elite:
+    default: false
+  betterhome.tier.unlimited:
+    default: false
+  betterhome.home:
+    description: Legacy alias for betterhome.command.home
+    default: true
+  betterhome.sethome:
+    description: Legacy alias for betterhome.command.sethome
+    default: true
+  betterhome.delhome:
+    description: Legacy alias for betterhome.command.delhome
+    default: true
+  betterhome.homes.1:
+    default: false
+  betterhome.homes.2:
+    default: false
+  betterhome.homes.3:
+    default: false
+  betterhome.homes.5:
+    default: false
+  betterhome.homes.10:
+    default: false
+  betterhome.homes.16:
+    default: false
+  betterhome.homes.unlimited:
+    default: false
+  betterhome.admin:
+    default: op
+    children:
+      betterhome.command.home: true
+      betterhome.command.sethome: true
+      betterhome.command.delhome: true
+      betterhome.command.buyhomeslot: true
+      betterhome.buyhome: true
+      betterhome.home: true
+      betterhome.sethome: true
+      betterhome.delhome: true
+      betterhome.tier.unlimited: true
+  betterhome.*:
+    default: false
+    children:
+      betterhome.admin: true
+      betterhome.command.home: true
+      betterhome.command.sethome: true
+      betterhome.command.delhome: true
+      betterhome.command.buyhomeslot: true
+      betterhome.buyhome: true

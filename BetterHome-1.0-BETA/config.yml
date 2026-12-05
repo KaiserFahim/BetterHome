@@ -1,0 +1,119 @@
+# ============================================================
+#   BetterHome Configuration
+#   Plugin by xDanArts
+# ============================================================
+
+settings:
+  default-home-name: home
+  max-homes-default: 3
+  teleport-warmup: 3
+  teleport-cooldown: 5
+  cancel-on-move: true
+
+# ── GUI Materials ─────────────────────────────────────────────────────────────
+# Valid Minecraft material names only (e.g. PURPLE_STAINED_GLASS_PANE)
+gui:
+  # Top and bottom border rows
+  border-glass: PURPLE_STAINED_GLASS_PANE
+  # Side columns, locked slots, and empty background
+  fill-glass: GRAY_STAINED_GLASS_PANE
+  # Column 4 separator between the two groups of 3 beds
+  separator-glass: PURPLE_STAINED_GLASS_PANE
+
+  # Dye shown below a home that IS set (click = delete confirmation)
+  dye-occupied: RED_DYE
+  # Dye shown below an empty home slot (click = set home here)
+  dye-empty: WHITE_DYE
+
+  # Confirmation dialog button materials
+  confirm-glass-yes: LIME_STAINED_GLASS_PANE
+  confirm-glass-no: RED_STAINED_GLASS_PANE
+
+  # Bed color per home slot index — cycles if there are more homes than entries.
+  # Change or reorder freely. Must be valid *_BED material names.
+  bed-colors:
+    - CYAN_BED
+    - PURPLE_BED
+    - BLUE_BED
+    - LIGHT_BLUE_BED
+    - LIME_BED
+    - YELLOW_BED
+    - ORANGE_BED
+    - PINK_BED
+    - WHITE_BED
+    - MAGENTA_BED
+    - GREEN_BED
+    - RED_BED
+    - BROWN_BED
+    - GRAY_BED
+    - LIGHT_GRAY_BED
+    - BLACK_BED
+
+# ── GUI Text ──────────────────────────────────────────────────────────────────
+# All text supports MiniMessage formatting.
+# Placeholders: <name> <world> <x> <y> <z> <count> <max> <page> <total>
+gui-text:
+  # Inventory title
+  title: "<dark_gray>[<gradient:#a855f7:#60efff>BetterHome</gradient><dark_gray>] <white>My Homes"
+
+  # Top-center header item
+  header-name: "<gradient:#a855f7:#60efff><bold>My Homes</bold></gradient>"
+  header-lore: "<gray>Homes: <white><count> <dark_gray>/ <white><max>"
+
+  # Occupied home — bed item (click = teleport)
+  home-name:         "<gradient:#a855f7:#60efff><bold><name></bold></gradient>"
+  home-lore-world:   "<dark_gray>World  <gray><world>"
+  home-lore-coords:  "<dark_gray>X <gray><x>  <dark_gray>Y <gray><y>  <dark_gray>Z <gray><z>"
+  home-lore-action:  "<yellow>▶ Click to teleport"
+
+  # Occupied home — dye item below bed (click = delete confirmation)
+  dye-occupied-name: "<red>⌫ Delete Home"
+  dye-occupied-lore: "<dark_gray>Click to delete <white><name>"
+
+  # Empty slot — bed item
+  empty-bed-name: "<gray>Empty Slot"
+  empty-bed-lore: "<dark_gray>Click to set a home here"
+
+  # Empty slot — dye item below bed
+  empty-dye-name: "<green>✚ Set Home Here"
+  empty-dye-lore: "<gray>Click to set a home at your location"
+
+  # Navigation arrows and info book
+  nav-prev:        "<gray>« Previous"
+  nav-next:        "<gray>Next »"
+  info-name:       "<white><bold>My Homes</bold>"
+  info-lore-count: "<gray>Homes: <white><count> <dark_gray>/ <white><max>"
+  info-lore-page:  "<dark_gray>Page <white><page> <dark_gray>/ <white><total>"
+  info-lore-hint1: "<dark_gray>Click bed to teleport"
+  info-lore-hint2: "<dark_gray>Click red dye to delete"
+
+  # Confirmation dialog
+  confirm-title:     "<dark_gray>Delete <red><name><dark_gray>?"
+  confirm-info-lore: "<red>This home will be permanently deleted!"
+  confirm-yes-name:  "<green><bold>✔ Confirm Delete</bold>"
+  confirm-yes-lore1: "<gray>Delete home '<white><name><gray>'"
+  confirm-yes-lore2: "<dark_gray>This cannot be undone."
+  confirm-no-name:   "<red><bold>✘ Cancel</bold>"
+  confirm-no-lore:   "<gray>Go back to your homes."
+
+# ── Messages ──────────────────────────────────────────────────────────────────
+messages:
+  prefix: "<dark_gray>[<gradient:#a855f7:#60efff>BetterHome</gradient><dark_gray>] <reset>"
+
+  home-set:           "<green>✔ Home '<white><name><green>' has been set!"
+  home-updated:       "<green>✔ Home '<white><name><green>' has been updated!"
+  home-deleted:       "<red>✖ Home '<white><name><red>' deleted."
+  home-not-found:     "<red>✘ Home '<white><name><red>' not found."
+  home-limit:         "<red>✘ Home limit reached! You can have at most <white><limit><red> home(s)."
+
+  teleport-success:   "<green>✔ Teleported to <white><name><green>!"
+  teleport-cancelled: "<red>✘ Teleport cancelled — you moved!"
+  teleport-cooldown:  "<red>✘ Please wait <white><seconds>s<red> before teleporting again."
+
+  home-set-prompt:    "<gray>Type a name for your new home in chat. <dark_gray>('cancel' to abort)"
+  home-set-cancelled: "<gray>✖ Cancelled."
+
+  no-homes:      "<gray>You have no homes set. Use <white>/sethome [name]<gray> to create one."
+  no-permission: "<red>✘ You don't have permission for this."
+  player-only:   "<red>✘ This command can only be used by players."
+  invalid-name:  "<red>✘ Invalid name — use letters, numbers, - or _ only."

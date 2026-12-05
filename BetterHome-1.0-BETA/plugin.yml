@@ -1,0 +1,58 @@
+name: BetterHome
+version: '1.0-BETA'
+main: de.xdanarts.betterhome.BetterHome
+api-version: '1.21'
+author: xDanArts
+description: DonutSMP-style GUI home system.
+
+commands:
+  home:
+    description: Open home GUI or teleport to a named home
+    usage: /<command> [name]
+    aliases: [homes]
+  sethome:
+    description: Set a home at your current position
+    usage: /<command> [name]
+  delhome:
+    description: Delete a home
+    usage: /<command> <name>
+
+permissions:
+  betterhome.home:
+    description: Use /home
+    default: true
+  betterhome.sethome:
+    description: Use /sethome
+    default: true
+  betterhome.delhome:
+    description: Use /delhome
+    default: true
+  betterhome.homes.1:
+    description: Set up to 1 home
+    default: true
+  betterhome.homes.2:
+    description: Set up to 2 homes
+    default: false
+  betterhome.homes.3:
+    description: Set up to 3 homes
+    default: false
+  betterhome.homes.5:
+    description: Set up to 5 homes
+    default: false
+  betterhome.homes.10:
+    description: Set up to 10 homes
+    default: false
+  betterhome.homes.16:
+    description: Set up to 16 homes (admin default)
+    default: false
+  betterhome.homes.unlimited:
+    description: Set unlimited homes
+    default: false
+  betterhome.admin:
+    description: Full BetterHome admin access (16 homes + all commands)
+    default: op
+    children:
+      betterhome.home: true
+      betterhome.sethome: true
+      betterhome.delhome: true
+      betterhome.homes.16: true
